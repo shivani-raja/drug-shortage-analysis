@@ -1,33 +1,11 @@
 
 # FDA Drug Shortage Analysis
 
-Drug shortages 
-
-## About the data
-
-Data is obtained from the OpenFDA API.
-The dataset represents a snapshot of the current status of drug availability in the United States.
-
-In the analysis we assume drugs with status of 'Unavailable' or 'Limited Availability' are facing drug shortage.
-
-An NDC typically looks like:
-
-12345-6789-01
-
-It has 3 parts:
-
-1. Labeler Code
-Identifies the manufacturer
-Assigned by the U.S. Food and Drug Administration
-2. Product Code
-Identifies:
-drug formulation
-strength
-dosage form
-3. Package Code
-Identifies:
-package size
-packaging type (bottle, blister pack, etc.)
+In the United States, drug shortages are defined as time periods when a drug's demand or projected demand exceeds its supply.
+In 2023, drug shortages affected 18 percent of US citizens (Beleche et al, 2024), amounting to 38.8 million individuals.
+This dashboard analyses the current state of drug shortages in the United States, leveraging data from the OpenFDA API
+<a href="https://open.fda.gov/apis/drug/drugshortages/">Drug Shortages endpoint.<a/> Data represents a current snapshot
+of drug shortages in the United States and is refreshed daily.
 
 ## How to use this app
 
