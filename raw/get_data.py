@@ -2,7 +2,6 @@ import pandas as pd
 import requests
 from functools import lru_cache
 
-
 @lru_cache(maxsize=1)
 def get_data():
     """Retrieve all data from the OpenFDA API."""

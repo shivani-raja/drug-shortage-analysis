@@ -1,0 +1,84 @@
+/* CONSTANTS */
+
+@import url('https://fonts.googleapis.com/css2?family=Chivo:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+  --background-color-1: #e1faed;
+  --background-color-2: #e3f4fa;
+  --black: #1c2924;
+  --white: #ffffff;
+  --font: 'Chivo';
+}
+
+html {
+    background-image: linear-gradient(to bottom right, var(--background-color-1), var(--background-color-2));
+    padding: 30px;
+}
+
+p, a, span {
+    font-family:  var(--font);
+    font-weight: 200;
+    color: var(--black);
+}
+
+.logo {
+    margin-bottom: 2rem;
+}
+
+h1, h2, h3 {
+    font-family:  var(--font);
+    font-weight: 100;
+    color: var(--black);
+}
+
+.subheading {
+    font-size: 14px;
+    text-transform: uppercase;
+    font-weight: 300;
+}
+
+.footnote {
+    margin: 20px 0px 0px 0px;
+    font-size: 14px;
+    display: inline-block;
+}
+
+.chart {
+    border: 1px solid var(--black);
+    border-radius: 20px;
+    padding: 0px 20px 0px 20px;
+    margin: 0px;
+}
+
+.chart-row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.current-shortage-status {
+    width: 40%;
+}
+
+.drug-delivery-method {
+    width: 40%;
+}
+
+.drugs-by-manufacturer {
+    width: 95%;
+}
+
+.drugs-by-therapeutic-category {
+    width: 52%
+}
+
+.drugs-by-shortage-reason {
+    width: 52%;
+}
+
+@media (max-width: 768px) {
+    .chart {
+        width: 100% !important;
+        padding: 20px 0px 0px 20px;
+    }
+}
+

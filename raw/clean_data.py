@@ -45,7 +45,4 @@ class DataCleaner:
 
     def _clean_availability_typos(self):
         """Removes typos in the availability field."""
-        for typo in Config.TYPOS:
-            self.df["availability"] = self.df["availability"].str.replace(
-                typo, "Limited Availability"
-            )
+        self.df["availability"] = self.df["availability"].replace(Config.TYPOS)
