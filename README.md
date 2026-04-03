@@ -8,6 +8,8 @@ Drug shortages
 Data is obtained from the OpenFDA API.
 The dataset represents a snapshot of the current status of drug availability in the United States.
 
+In the analysis we assume drugs with status of 'Unavailable' or 'Limited Availability' are facing drug shortage.
+
 An NDC typically looks like:
 
 12345-6789-01

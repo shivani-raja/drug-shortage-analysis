@@ -43,3 +43,5 @@ class Config:
         "IRRIGATION": "Irrigation/Other",
         np.nan: "Unknown",
     }
+
+    TEMPLATE = "ggplot2"
