@@ -63,7 +63,7 @@ h1, h2, h3 {
     width: 40%;
 }
 
-.drugs-by-manufacturer {
+.drugs-by-manufacturer, .drug-browser {
     width: 95%;
 }
 

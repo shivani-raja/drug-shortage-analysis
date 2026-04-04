@@ -172,7 +172,7 @@ class AppOutput:
                     className="chart-row",
                 ),
                 html.Div(
-                    [html.H2("Browse all drugs"), drug_browser], className="chart"
+                    [html.H2("Browse all drugs"), drug_browser], className="drug-browser chart"
                 ),
                 footnote,
             ]
