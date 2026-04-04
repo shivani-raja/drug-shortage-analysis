@@ -9,7 +9,7 @@ of drug shortages in the United States and is refreshed daily.
 
 ## How to use this app
 
-You can view the app live at:
+You can view the app live at: https://drug-shortage-analysis.onrender.com/
 
 Alternatively, if you wish to run the app locally:
 
