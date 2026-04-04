@@ -1,7 +1,5 @@
 import dash
-import dash_bootstrap_components as dbc
 import pandas as pd
-from dash import dcc, html, Input, Output
 
 from raw.get_data import get_data
 from raw.clean_data import DataCleaner

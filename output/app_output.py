@@ -1,4 +1,3 @@
-import dash_bootstrap_components as dbc
 import pandas as pd
 from dash import dcc, html, dash_table
 from dash.html import Div
