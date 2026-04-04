@@ -7,23 +7,25 @@ from domain.make_charts import ChartMaker
 from output.app_output import AppOutput
 
 
-def run_app():
+def get_charts_and_data():
     records = get_data()
     dc = DataCleaner(records)
     processed_data = dc.clean_data()
     c = ChartMaker(processed_data)
     charts = c.make_charts()
-    app = make_app(charts, processed_data)
-    app.run(debug=True)
+    return charts, processed_data
 
-def make_app(charts: dict, data: pd.DataFrame) -> dash.Dash:
-    app = dash.Dash()
-    app.layout = AppOutput.get_output(charts, data)
-    return app
+# initialise app
+app = dash.Dash(__name__)
+app.title = "Drug Shortage Analysis"
+server = app.server
 
+# get charts
+charts, data = get_charts_and_data()
+app.layout = AppOutput.get_output(charts, data)
 
 if __name__ == "__main__":
-    run_app()
+    app.run(debug=True)
 
 
 
